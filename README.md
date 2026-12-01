@@ -31,8 +31,6 @@ These are the files of the Kaggle dataset used in the project ([Aircraft Predict
 DATA_URL = "https://raw.githubusercontent.com/officialar33b/ISE-518-Final-Project/data/"
 ```
 
-Make sure this repository is **public**, so the instructor can open it without an access request.
-
 ## How to run
 
 1. Open the notebook in Google Colab, either with the badge above or via *File → Open notebook → GitHub*.
@@ -73,4 +71,5 @@ The data is simulated and public. No private or employer data is used.
 
 ## AI use
 
-Generative AI (Anthropic's Claude) was used during this project to help draft code, notebook text and the written report, and to check data sources and references. The team reviewed the material, ran the notebook and is responsible for the final content and results.
+Generative AI was used during this project to help draft code, notebook text and the written report, and to check data sources and references. The team reviewed the material, ran the notebook and is responsible for the final content and results.
+
