@@ -2,6 +2,8 @@
 
 Course project notebook that predicts the **remaining useful life (RUL)** of turbofan engines from sensor data (NASA C-MAPSS, FD001 subset). It covers the problem statement, exploratory data analysis, leakage-free data preparation, a mean baseline, linear regression, XGBoost and an LSTM, systematic parameter experiments, test evaluation (RMSE and NASA score), and engineering recommendations.
 
+## **Group 9**
+
 ## **Team members:** *(Muhammad Areeb (202510930), Safa Ansari (202510890))*
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/officialar33b/ISE-518-Final-Project/blob/dev/Aircraft_Engine_RUL_Project.ipynb)
