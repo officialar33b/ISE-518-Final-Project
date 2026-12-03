@@ -2,11 +2,12 @@
 
 Course project notebook that predicts the **remaining useful life (RUL)** of turbofan engines from sensor data (NASA C-MAPSS, FD001 subset). It covers the problem statement, exploratory data analysis, leakage-free data preparation, a mean baseline, linear regression, XGBoost and an LSTM, systematic parameter experiments, test evaluation (RMSE and NASA score), and engineering recommendations.
 
-**Team members:** *(add names)*
+## **Group 9**
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/<user>/<repo>/blob/main/Aircraft_Engine_RUL_Project.ipynb)
+## **Team members:** *(Muhammad Areeb (202510930), Safa Ansari (202510890))*
 
-*(Replace `<user>` and `<repo>` in the link above with your GitHub user name and repository name.)*
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/officialar33b/ISE-518-Final-Project/blob/dev/Aircraft_Engine_RUL_Project.ipynb)
+
 
 ---
 
@@ -29,14 +30,14 @@ No setup is needed. The notebook reads the three files straight from a public UR
 These are the files of the Kaggle dataset used in the project ([Aircraft Predictive Maintenance](https://www.kaggle.com/code/sharanharsoor/aircraft-predictive-maintenance)), which is the FD001 subset of NASA's [CMAPSS Jet Engine Simulated Data](https://data.nasa.gov/dataset/cmapss-jet-engine-simulated-data). Kaggle needs a login, so the notebook reads an identical public copy on GitHub instead. `DATA_URL` in Section 2 is pinned to one fixed commit, so the files cannot change:
 
 ```python
-DATA_URL = "https://raw.githubusercontent.com/umbertogriffo/Predictive-Maintenance-using-LSTM/18de0efbec638e217763c7e7e66be5b55cce0435/Dataset/"
+DATA_URL = "https://raw.githubusercontent.com/officialar33b/ISE-518-Final-Project/data/"
 ```
-
-Make sure this repository is **public**, so the instructor can open it without an access request.
 
 ## How to run
 
 1. Open the notebook in Google Colab, either with the badge above or via *File → Open notebook → GitHub*.
+
+
 2. Optional: *Runtime → Change runtime type → GPU* makes the LSTM part faster. CPU works fine.
 3. *Runtime → Run all*.
 
@@ -72,4 +73,5 @@ The data is simulated and public. No private or employer data is used.
 
 ## AI use
 
-Generative AI (Anthropic's Claude) was used during this project to help draft code, notebook text and the written report, and to check data sources and references. The team reviewed the material, ran the notebook and is responsible for the final content and results.
+Generative AI was used during this project to help draft code, notebook text and the written report, and to check data sources and references. The team reviewed the material, ran the notebook and is responsible for the final content and results.
+
